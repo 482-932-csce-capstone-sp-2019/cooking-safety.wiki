@@ -1,5 +1,5 @@
 * [Home](https://github.com/482-932-csce-capstone-sp-2019/cooking-safety/wiki)
 * [Contributions](https://github.com/482-932-csce-capstone-sp-2019/cooking-safety/wiki/Contributions)
-* [Script List](https://github.com/482-932-csce-capstone-sp-2019/cooking-safety/wiki/List)
+* [Script List](https://github.com/482-932-csce-capstone-sp-2019/cooking-safety/wiki/Script-List)
 * [Design Documentation](https://github.com/482-932-csce-capstone-sp-2019/cooking-safety/wiki/Design-Documentation)
 * [Demo Materials](https://github.com/482-932-csce-capstone-sp-2019/cooking-safety/wiki/Demo-Materials)
