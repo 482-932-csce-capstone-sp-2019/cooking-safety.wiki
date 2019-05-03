@@ -22,30 +22,30 @@ This script is used to track the different states of the Hand. The failures for 
 
 ### Contructors
 
-- `HandState(bool left)`
+- `public HandState(bool left)`
   - `left` - If this HandState object represents the left hand
   - Sets the material to the right or left hand and making the state dirty
 
 ### Functions
 
-- `soap()`
+- `public void soap()`
   - Soaps the hand if it isn't gloved
-- `clean()`
+- `public void clean()`
   - Cleans the hand if it is soaped
-- `dirty()`
+- `public void dirty()`
   - Makes the hand dirty if it isn't gloved
-- `glove()`
+- `public void glove()`
   - Makes the hand gloved if it is clean
   - Fails the user if their hands aren't clean
-- `unglove()`
+- `public void unglove()`
   - If the hand is in the `[gloved, beef, chicken]` state, make the hands dirty
-- `touch_chicken()`
+- `public void touch_chicken()`
   - If the hand is in the `beef` state, fail for cross contamination
-  - If the hand isn't in the `chicken` or `gloved` state, fail for touching meat with bare hands
-- `touch_beef()`
+  - If the hand isn't in the `chicken` or `public void gloved` state, fail for touching meat with bare hands
+- `public void touch_beef()`
   - If the hand is in the `chicken` state, fail for cross contamination
   - If the hand isn't in the `beef` or `gloved` state, fail for touching meat with bare hands
-- `touch_bread()`
+- `public void touch_bread()`
   - If the hand isn't in the `beef`, `chicken`, or `gloved` state, fail for touching bread with bare hands
-- `to_s()`
+- `public string to_s()`
   - Returns a string representation of the current HandState

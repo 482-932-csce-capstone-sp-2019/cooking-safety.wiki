@@ -8,8 +8,8 @@ This script has Snapping as its base class. We then override `Touched` to call o
 
 ### Functions
 
-- `Touched(Hand hand)`
+- `public override void Touched(Hand hand)`
   - `hand` - The hand that touched this object
   - Overrides the `Snapping` version of this function
-- `Touch_Bread(Hand hand)`
+- `private void Touch_Bread(Hand hand)`
   - `hand` - The hand that touched this bread object

@@ -13,15 +13,15 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Start()`
+- `private void Start()`
   - Loads the `inverse_mat` Material to prepare for switching materials later
-- `SwitchMaterial()`
+- `private void SwitchMaterial()`
   - Switches the material from its current material to the `inverse_mat`. Stores the old Material back in `inverse_mat`.
-- `OnTriggerEnter(Collider other)`
+- `private void OnTriggerEnter(Collider other)`
   - `other` - The collider that entered this object's collider
   - Calls `Activate()` and `SwitchMaterial()` if the user's hand is the GameObject of the collider
-- `OnTriggerExit(Collider other)`
+- `private void OnTriggerExit(Collider other)`
   - `other` - The collider that entered this object's collider
   - Calls `SwitchMaterial()` if the user's hand is the GameObject of the collider
-- `Activate()`
+- `protected virtual void Activate()`
   - This function is intended to be overwritten by subclasses to provide functionality to the button

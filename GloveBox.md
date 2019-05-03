@@ -8,12 +8,12 @@ This script has Interactable as its base class. It overrides the `Touched`, `Unt
 
 ### Functions
 
-- `Touched(Hand hand)`
+- `public override void Touched(Hand hand)`
   - `hand` - The hand that touched this object
   - Does nothing, but necessary to override the base class
-- `Untouched(Hand hand)`
+- `public override void Untouched(Hand hand)`
   - `hand` - The hand that stopped touching this object
   - Does nothing, but necessary to override the base class
-- `Poked(Collider other)`
+- `public override void Poked(Collider other)`
   - `hand` - The hand that poked this object
   - Tells the hand to update its hand state to gloved

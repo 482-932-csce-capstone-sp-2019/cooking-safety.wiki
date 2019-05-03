@@ -1,6 +1,6 @@
 ### General Information
 
-This script does a lot of the heavy lifting of gathering the controller inputs and applying them to our game. It helps also to apply realistic movement to objects we pick up and release. 
+This script does a lot of the heavy lifting of gathering the controller inputs and applying them to our game. It helps also to apply realistic movement to objects we pick up and release.
 
 ### Base Class
 
@@ -25,32 +25,32 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Awake()`
+- `private void Awake()`
   - Sets `m_Pose` and `m_Joint` for use throughout the simulation
-- `Update()`
+- `private void Update()`
   - If inputs are made, then `Touch` or both `Poke` and `Untouch` are called depending on the input
-- `OnTriggerEnter(Collider other)`
+- `private void OnTriggerEnter(Collider other)`
   - `other` - The collider that entered this object's collider
   - Adds Interactables that enter our collider to our list of Interactables
-- `OnTriggerExit(Collider other)`
+- `private void OnTriggerExit(Collider other)`
   - `other` - The collider that entered this object's collider
   - Removes Interactables that exit our collider from our list of Interactables
-- `Attach(Interactable interactable)`
+- `public void Attach(Interactable interactable)`
   - `interactable` - The interactable to attach
   - Connects the interactable to the Hand's fixed joint
-- `Detach()`
+- `public void Detach()`
   - Removes the interactable from the Hand's fixed joint
-- `Touch()`
+- `public void Touch()`
   - Calls the Interactable's `Touched` function so it can know when it has been touched
     - Provides another type of input while avoiding multiple SteamVR input mappings
-- `Untouch()`
+- `public void Untouch()`
   - Calls the Interactable's `Untouched` function so it can know when it has been untouched
-- `Poke()`
+- `public void Poke()`
   - Calls `Poked` on the current Interactable
     - Another form of input, used mainly for immovable object interactions
-- `copyVelocity(Interactable interactable)`
+- `public void copyVelocity(Interactable interactable)`
   - `interactable` - The interactable to copy the velocity to
   - Copies the velocity of the hand to an interactable
   - Used to make the release of Interactable's more natural
-- `getNearestInteractable()`
+- `private Interactable getNearestInteractable()`
   - Gets the nearest interactable within the Hand's collider

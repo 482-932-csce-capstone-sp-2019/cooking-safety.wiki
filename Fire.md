@@ -25,15 +25,15 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Extinguished()`
+- `public void Extinguished()`
   - This function is called by the `Extinguisher` script when it is putting out the fire
-- `OnEnable()`
+- `public void OnEnable()`
   - This function sets our fail time for the fire when it is Enabled
-- `Update()`
+- `void Update()`
   - Checks to see if the fire has been fully entiguished
     - If so, stop the particle system and disable this game object
   - Checks to see if the user failed to put out the fire in time
-- `LateUpdate()`
+- `private void LateUpdate()`
   - Makes changes to `m_System` and `m_Particles` depending on the fire's current extinguished amount
-- `InitializeIfNeeded()`
+- `void InitializeIfNeeded()`
   - Initializes `m_System` and `m_Particles` if they haven't been already

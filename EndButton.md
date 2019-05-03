@@ -8,7 +8,7 @@ This script has Button as its base class. It overrides the `Activate()` function
 
 ### Functions
 
-- `Activate()`
+- `protected override void Activate()`
   - This function calls our other function `checkCookedTemp()` and loads the Results scene.
-- `checkCookedTemp()`
+- `public void checkCookedTemp()`
   - This function finds the beef and chicken patties in the scene, checks to see if it was cooked above the required temperature, and sends the Results and the user to the Results scene.

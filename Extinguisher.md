@@ -13,11 +13,11 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Update()`
-  - For each fire in our list of fires, call `Extinguish()` to put out part of that fire. 
-- `OnTriggerEnter(Collider other)`
+- `void Update()`
+  - For each fire in our list of fires, call `Extinguish()` to put out part of that fire.
+- `private void OnTriggerEnter(Collider other)`
   - `other` - The collider that entered this object's collider
   - Adds Fire objects to our list
-- `OnTriggerExit(Collider other)`
+- `private void OnTriggerExit(Collider other)`
   - `other` - The collider that entered this object's collider
   - Removes Fire objects from our list

@@ -13,15 +13,15 @@ This script has Interactable as its base class. It overrides the `Touched`, `Unt
 
 ### Functions
 
-- `Start()`
+- `new void Start()`
   - Calls the `Start` function from the base class and sets the `griddle_on` flag to false
-- `Touched(Hand hand)`
+- `public override void Touched(Hand hand)`
   - `hand` - The hand that touched this object
   - Does nothing, needed to override from base class
-- `Untouched(Hand hand)`
+- `public override void Untouched(Hand hand)`
   - `hand` - The hand that stopped touching this object
   - Does nothing, needed to override from base class
-- `Poked(Hand hand)`
+- `public override void Poked(Hand hand)`
   - `hand` - The hand that poked this object
   - Updates the visuals of the controls to show the change of griddle state
   - Uses the `griddle_on` flag to determine what rotation and settings need to be made

@@ -17,26 +17,26 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Start()`
+- `public void Start()`
   - Stores the data of the object's starting transform
-- `Reset()`
+- `public void Reset()`
   - Reset's the object to it's initial position, rotation, and velocity
-- `Touched(Hand hand)`
+- `public virtual void Touched(Hand hand)`
   - `hand` - The hand that started touching it
   - Virtual function to be overwritten by child classes if they want specific functionality to happen when touched
-- `Untouched(Hand hand)`
+- `public virtual void Untouched(Hand hand)`
   - `hand` - The hand that stopped touching it
   - Virtual function to be overwritten by child classes if they want specific functionality to happen when untouched
 
-- `Poked(Hand hand)`
+- `public virtual void Poked(Hand hand)`
   - `hand` - The hand that poked it
   - Virtual function to be overwritten by child classes if they want specific functionality to happen when poked
 
-- `Pickup(Hand hand)`
+- `public void Pickup(Hand hand)`
   - `hand` - The hand that picked it up
   - Update's the object's position in the hand that's held and attach the object to the hand
 
-- `Drop(Hand hand)`
+- `public void Drop(Hand hand)`
   - `hand` - The hand that dropped it
   - Copies the velocity of the hand to the object and detaches it from the hand
 

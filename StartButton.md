@@ -8,5 +8,5 @@ This script has Button as its base class. It overrides the Activate button to pr
 
 ### Functions
 
-- `Activate()`
+- `protected override void Activate()`
   - This function simply loads the Kitchen scene so the user can begin to use the simulation.

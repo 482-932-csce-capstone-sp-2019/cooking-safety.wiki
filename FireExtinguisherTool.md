@@ -4,7 +4,7 @@ This script is used to slightly adjust the interaction of the fire extinguisher 
 
 ### Base Class
 
-This script has Tool as its base class. It overrides the `Touched` function of Tool. 
+This script has Tool as its base class. It overrides the `Touched` function of Tool.
 
 ### Variables
 
@@ -15,8 +15,8 @@ This script has Tool as its base class. It overrides the `Touched` function of T
 
 ### Functions
 
-- `Awake()`
+- `public void Awake()`
   - Sets the `pin` variable to the child GameObject's `Pin` object
-- `Touched(Hand hand)`
+- `public override void Touched(Hand hand)`
   - `hand` - The hand that touched this object
   - If the pin hasn't been pulled yet and is being held, then the user pulls the pin to enable usage of the fire extinguisher

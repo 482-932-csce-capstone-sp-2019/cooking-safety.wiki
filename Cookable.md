@@ -26,7 +26,7 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Start()`
+- `void Start()`
   - Initializes values of `start_temp`, `mat`, `startColor`, and `endColor`
-- `Update()`
+- `void Update()`
   - Updates the object's color and temperature if the object is on a hot griddle

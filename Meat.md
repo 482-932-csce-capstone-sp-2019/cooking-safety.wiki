@@ -16,11 +16,11 @@ This script has Snapping as its base class. We then override `Touched` to call o
 
 ### Functions
 
-- `Touched(Hand hand)`
+- `public override void Touched(Hand hand)`
   - `hand` - The hand that touched this object
   - Overrides the `Snapping` version of this function
-- `Touch_Meat(Hand hand)`
+- `private void Touch_Meat(Hand hand)`
   - `hand` - The hand that touched this meat object
-- `OnCollisionEnter(Collision col)`
+- `void OnCollisionEnter(Collision col)`
   - `col` - The collision object that describes the collision with this meat object's collider
   - Note: to prevent multiple failures, we only record the failure from the Chicken version of the meat. If more meat types are introduced, a different solution will be required.

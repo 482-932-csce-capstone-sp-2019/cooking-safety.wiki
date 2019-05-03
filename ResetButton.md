@@ -8,5 +8,5 @@ This script has Button as its base class. It overrides the Activate button to pr
 
 ### Functions
 
-- `Activate()`
+- `protected override void Activate()`
   - This function clears the list of reasons in `Results.reasons` and sends the user back to the Kitchen scene.

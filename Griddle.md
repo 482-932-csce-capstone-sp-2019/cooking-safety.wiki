@@ -13,13 +13,13 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `TurnOn()`
+- `public void TurnOn()`
   - Switches a flag to true and starts cooking all objects currently on the griddle
-- `TurnOn()`
+- `public void TurnOn()`
   - Switches a flag to false and stops cooking all objects currently on the griddle
-- `OnTriggerEnter(Collider other)`
+- `private void OnTriggerEnter(Collider other)`
   - `other` - The collider that entered this object's collider
   - Starts cooking the object if if is Cookable and play's a sizzling noise
-- `OnTriggerExit(Collider other)`
+- `private void OnTriggerExit(Collider other)`
   - `other` - The collider that entered this object's collider
   - Stops cooking the object if it is Cookable

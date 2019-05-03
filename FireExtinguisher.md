@@ -19,11 +19,11 @@ This script has MonoBehaviour as its base class.
 
 ### Functions
 
-- `Awake()`
+- `void Awake()`
   - Disables the extinguisher game object so it is only enabled when the user is activating the fire extinguisher
-- `Update()`
+- `void Update()`
   - If the object is being held, then call `StartExtinguish()` or `StopExtinuish()` depending on the current user's input
-- `StartExtinguish()`
+- `private void StartExtinguish()`
   - Enables the extinguisher GameObject
-- `StopExtinguish()`
+- `private void StopExtinguish()`
   - If the extinguisher was on in the last frame, disable the extinguisher
